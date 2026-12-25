@@ -1,0 +1,5 @@
+Mình muốn hỏi đáp trước khi làm, chưa viết code. Yêu cầu của chị Linh: "Hà cần tìm kiếm và lọc danh sách việc trên app. Thêm tìm kiếm và lọc cho GET /tasks."
+Hãy đọc dự án rồi hỏi mình từng câu một về những điều chưa rõ, mỗi câu kèm vài phương án và phương án bạn khuyên. Dừng lại chờ mình trả lời. Điều chỉ chị Linh hoặc Hà biết thì bạn hỏi mình, mình sẽ hỏi lại họ.
+Khi đã đủ, nêu các cách làm kèm đề xuất để mình chọn, rồi trình bày lại từng phần của thiết kế; cuối mỗi phần hỏi "Điều gì sai hoặc còn thiếu?".
+Chỉ khi mình xác nhận xong mới ghi spec vào docs/specs/task-search-filter.md, gồm ba mục: User story; Tiêu chí chấp nhận (mỗi tiêu chí là một lệnh node scripts/try-request.js kèm kết quả mong đợi: mã HTTP và các việc trả về hoặc mã lỗi; có cả trường hợp biên); Ngoài phạm vi. Thêm mục khác nếu cần.
+Không sửa tệp nào khác, không commit. Ghi spec xong thì dừng, chưa lập plan.
